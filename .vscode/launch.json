@@ -7,7 +7,7 @@
       "request": "launch",
       "servertype": "openocd",
       "cwd": "${workspaceFolder}",
-      "executable": "${workspaceFolder}/lesson1/build/lesson1.elf",
+      "executable": "${workspaceFolder}/lesson2/build/lesson2.elf",
       "gdbPath": "/usr/bin/gdb-multiarch",
       "armToolchainPath": "/usr/bin",
       "serverpath": "/usr/bin/openocd",
